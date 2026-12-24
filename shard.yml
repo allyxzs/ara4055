@@ -1,0 +1,7 @@
+name: ara4055
+version: 1.0.0
+description: ARA 4055 Planner Work Celebration celebration agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
